@@ -35,3 +35,15 @@ git remote set-url origin (URL) = Cambia la dirección del repositorio remoto or
 git remote remove origin = Elimina la conexión con el remoto llamado origin.
 
 git fetch origin = Descargar información del repositorio remoto.
+
+nano = crea un archivo
+
+git log --online = vemos todos los commit creados
+
+git reset --soft HEAD~1 = Deshace el ultimo commit hecho, el git add se mantiene
+
+git reset HEAD~1 = Deshace el commit y también el git add
+
+git reset--hard
+
+git revert
